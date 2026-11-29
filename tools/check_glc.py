@@ -64,6 +64,13 @@ def main() -> None:
         for f in tmp.iterdir():
             f.unlink()
         print(vid, info.get("title", "?"), "subs" if subs else "no subs")
+        if r.returncode:
+            print("   error:", r.stderr.strip().splitlines()[-1][:300] if r.stderr.strip() else r.returncode)
+        # Print a short summary so it can be read from the job log.
+        print("   duration:", info.get("duration"), "| chapters:",
+              [c.get("title") for c in info.get("chapters") or []][:12])
+        print("   description:", " ".join((info.get("description") or "").split())[:400])
+        print("   said:", text[:1800])
     (OUT / "tmp").rmdir()
 
 

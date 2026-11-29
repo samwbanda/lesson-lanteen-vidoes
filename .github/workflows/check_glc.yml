@@ -13,7 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: pip install -U yt-dlp
+      - uses: denoland/setup-deno@v2
+      - run: pip install -U "yt-dlp[default]"
       - run: python tools/check_glc.py
       - uses: actions/upload-artifact@v5
         with:
