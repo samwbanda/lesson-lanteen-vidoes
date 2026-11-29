@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build"
 OUT.mkdir(exist_ok=True)
 UA = "lesson-lantern-video-fetch"
+VERSION = 2
 
 
 def find_video_info(page, url):
@@ -57,12 +58,14 @@ def find_video_info(page, url):
 
 
 def candidates(info):
-    if info.get("mp4"):
-        yield info["mp4"]
+    # Full-quality copy first: the "-low" copies have very poor sound.
     yid = info.get("youtubeId")
     if yid:
-        yield f"https://cdn.kastatic.org/ka-youtube-converted/{yid}.mp4-low/{yid}-low.mp4"
         yield f"https://cdn.kastatic.org/ka-youtube-converted/{yid}.mp4/{yid}.mp4"
+    if info.get("mp4"):
+        yield info["mp4"]
+    if yid:
+        yield f"https://cdn.kastatic.org/ka-youtube-converted/{yid}.mp4-low/{yid}-low.mp4"
 
 
 def download(url, dest):
@@ -99,12 +102,15 @@ def main():
             if not ok:
                 failed.append(lesson_id)
                 continue
-            small = OUT / f"{lesson_id}.mp4"
-            # 360p, low bit rate, mono audio: small enough for phones.
+            # The version number is in the file name so phones fetch new copies.
+            small = OUT / f"{lesson_id}-v{VERSION}.mp4"
+            # 480p video (sharp writing), clear speech: still small for phones.
             subprocess.run([
                 "ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
-                "-vf", "scale=-2:360", "-c:v", "libx264", "-preset", "slow",
-                "-crf", "30", "-c:a", "aac", "-b:a", "48k", "-ac", "1",
+                "-vf", "scale=-2:'min(480,ih)'", "-c:v", "libx264",
+                "-preset", "slow", "-crf", "28",
+                "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                "-c:a", "aac", "-b:a", "80k", "-ac", "1", "-ar", "44100",
                 "-movflags", "+faststart", str(small)], check=True)
             raw.unlink()
             manifest[lesson_id] = {
