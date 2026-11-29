@@ -1,0 +1,7 @@
+{
+  "name": "lesson-lantern-alerts",
+  "description": "Sends parents' notifications for Lesson Lantern, from GitHub every 15 minutes",
+  "private": true,
+  "scripts": { "test": "node --test", "send": "node send.js" },
+  "dependencies": { "firebase-admin": "^13.0.0" }
+}

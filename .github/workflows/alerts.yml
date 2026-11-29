@@ -1,0 +1,51 @@
+# Sends Lesson Lantern parents' notifications every 15 minutes.
+# This repository is public, so GitHub runs it for free.
+# Needs the secret FIREBASE_SERVICE_ACCOUNT (the same one as the app repo).
+name: Parents' alerts
+on:
+  schedule:
+    # Odd minutes, because GitHub is busiest on the hour.
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['alerts/**', '.github/workflows/alerts.yml']
+concurrency: alerts
+permissions:
+  contents: write
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: alerts/package.json
+      - run: npm --prefix alerts install --no-audit --no-fund
+      - run: npm --prefix alerts test
+      - name: Send alerts
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            echo "::warning::Add the FIREBASE_SERVICE_ACCOUNT secret to this repository to send alerts."
+            exit 0
+          fi
+          npm --prefix alerts run send
+      # GitHub pauses timed jobs in public repositories after 60 days with
+      # no commits, so note a run once a month.
+      - name: Keep the timer running
+        if: github.event_name == 'schedule'
+        run: |
+          month=$(date -u +%Y-%m)
+          if [ "$(cat alerts/last-month.txt 2>/dev/null)" != "$month" ]; then
+            echo "$month" > alerts/last-month.txt
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add alerts/last-month.txt
+            git commit -m "Alerts still running ($month)"
+            git push
+          fi
