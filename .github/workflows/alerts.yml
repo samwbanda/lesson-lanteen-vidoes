@@ -23,8 +23,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: alerts/package.json
-      - run: npm --prefix alerts install --no-audit --no-fund
+          cache-dependency-path: alerts/package-lock.json
+      - run: npm --prefix alerts ci --no-audit --no-fund
       - run: npm --prefix alerts test
       - name: Send alerts
         env:
