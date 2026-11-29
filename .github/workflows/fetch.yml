@@ -1,0 +1,37 @@
+name: Fetch videos
+
+on:
+  push:
+    branches: [main]
+    paths: [videos.json, tools/**, .github/workflows/fetch.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y ffmpeg
+      - name: Fetch and shrink videos
+        run: python tools/fetch_khan.py
+      - name: Publish to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(python -c "import json;print(json.load(open('videos.json'))['release'])")
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Videos: $TAG" --notes "Lesson videos for Lesson Lantern. Khan Academy videos are CC BY-NC-SA 3.0 (khanacademy.org), used in a free, ad-free app."
+          gh release upload "$TAG" build/*.mp4 build/manifest.json --clobber
+      - uses: actions/upload-artifact@v5
+        with:
+          name: manifest
+          path: build/manifest.json

@@ -1,0 +1,23 @@
+{
+ "release": "term1",
+ "videos": {
+  "maths-1-5": {"title": "Comparing whole number place values", "url": "https://www.khanacademy.org/math/in-fifth-grade-math/fish-tale/revision-shapes-estimation-simple-operations-large-numbers/v/comparing-whole-number-place-values"},
+  "maths-1-6": {"title": "Writing a number in standard form", "url": "https://www.khanacademy.org/v/place-value-2"},
+  "maths-1-7": {"title": "Expanded form of numbers", "url": "https://www.khanacademy.org/math/arithmetic/x18ca194a:place-value-through-1-000-000/x18ca194a:numbers-in-expanded-form/v/expanded-form-of-numbers"},
+  "maths-1-8": {"title": "Comparing multi-digit numbers", "url": "https://www.khanacademy.org/math/mappers/number-and-operations-203-212/x261c2cc7:comparing-multi-digit-numbers/v/comparing-multi-digit-numbers"},
+  "maths-1-9": {"title": "Reasoning about factors and multiples", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-factors-multiples-and-patterns/imp-factors-and-multiples/v/reasoning-about-factors-and-multiples"},
+  "maths-1-10": {"title": "Identifying multiples", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-factors-multiples-and-patterns/imp-factors-and-multiples/v/identifying-multiples"},
+  "maths-1-11": {"title": "Greatest common factor explained", "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-d/v/greatest-common-divisor"},
+  "maths-1-12": {"title": "Least common multiple", "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-expressions-and-variables/cc-6th-lcm/v/least-common-multiple-exercise"},
+  "maths-1-13": {"title": "Math patterns: toothpicks", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-factors-multiples-and-patterns/imp-math-patterns/v/math-patterns-example-2"},
+  "maths-1-14": {"title": "Equivalent fractions with models", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/comparing-fractions-and-equivalent-fractions/imp-equivalent-fractions-2/v/equivalent-fractions-with-models"},
+  "maths-1-15": {"title": "Comparing fractions: fraction models", "url": "https://www.khanacademy.org/math/4th-grade-illustrative-mathematics/xa755074f458c4b7e:comparing-fractions-and-equivalent-fractions/xa755074f458c4b7e:imp-comparing-fractions-with-unlike-denominators-visually/v/comparing-fractions-visually-with-pies"},
+  "maths-1-16": {"title": "Adding fractions with like denominators", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-fractions-2/imp-adding-and-subtracting-fractions-with-like-denominators/v/adding-fractions-with-like-denominators"},
+  "maths-1-17": {"title": "Writing improper fractions as mixed numbers", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-fractions-2/imp-mixed-numbers/v/changing-an-improper-fraction-to-a-mixed-number"},
+  "maths-1-18": {"title": "Writing a number as a fraction and decimal", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-decimals/imp-decimals-vs-fractions/v/fraction-decimal-intuition-examples"},
+  "maths-1-19": {"title": "Rewriting fractions as decimals", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-decimals/writing-fractions-as-decimals/v/rewriting-fractions-as-decimals-math-4th-grade-khan-academy"},
+  "maths-1-20": {"title": "Comparing decimals (tenths and hundredths)", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/cc-4th-decimals/cc-4th-compare-decimals/v/comparing-decimals-with-hundredths"},
+  "english-1-4": {"title": "The present tense", "url": "https://www.khanacademy.org/humanities/class-10-english-grammar/x3d67a837f6da8e6b:mijbil-the-otter/x3d67a837f6da8e6b:verb-tenses/v/present-tense-verbs-the-parts-of-speech"},
+  "english-1-8": {"title": "Introduction to nouns", "url": "https://en.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:nouns-building-knowledge-8-grammar/v/introduction-to-nouns-the-parts-of-speech-grammar-khan-academy"}
+ }
+}
