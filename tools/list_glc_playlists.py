@@ -44,7 +44,37 @@ def main():
                 for e in (d.get("entries") or []) if e.get("id")]
         print(f"{p['id']} | {len(vids):4d} | {p.get('title')}", flush=True)
         out.append({"id": p["id"], "title": p.get("title"), "videos": vids})
+    # Playlists the channel tab doesn't show, found by search.
+    seen = {p["id"] for p in out}
+    for q in ["NGSA Booster Guyana Learning Channel",
+              "Guyana Learning Channel Mathematics Grade 4",
+              "Guyana Learning Channel Mathematics Grade 5",
+              "Guyana Learning Channel Science Grade 4",
+              "Guyana Learning Channel English Language Grade 4"]:
+        url = ("https://www.youtube.com/results?search_query="
+               + q.replace(" ", "+") + "&sp=EgIQAw%253D%253D")
+        for p in (flat(url).get("entries") or []):
+            pid = p.get("id") or ""
+            if pid in seen or not pid.startswith("PL"):
+                continue
+            d = flat(f"https://www.youtube.com/playlist?list={pid}")
+            owner = d.get("channel") or d.get("uploader") or ""
+            if "learning channel" not in owner.lower():
+                continue
+            seen.add(pid)
+            vids = [{"id": e["id"], "title": e.get("title"),
+                     "duration": e.get("duration")}
+                    for e in (d.get("entries") or []) if e.get("id")]
+            print(f"{pid} | {len(vids):4d} | {d.get('title')} (search)", flush=True)
+            out.append({"id": pid, "title": d.get("title"), "videos": vids})
     (OUT / "glc_playlists.json").write_text(json.dumps(out, indent=1))
+
+    # Every upload, so lessons can be grouped by subject and grade.
+    up = flat("https://www.youtube.com/@guyanalearningchannel/videos")
+    ups = [{"id": e["id"], "title": e.get("title"), "duration": e.get("duration")}
+           for e in (up.get("entries") or []) if e.get("id")]
+    print("uploads:", len(ups), flush=True)
+    (OUT / "glc_uploads.json").write_text(json.dumps(ups, indent=1))
 
 
 if __name__ == "__main__":
