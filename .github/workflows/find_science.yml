@@ -1,0 +1,21 @@
+name: Find science videos
+
+# Searches trusted children's science channels for each Science lesson.
+# Titles and ids only; nothing is downloaded.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/find_science.py]
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -U yt-dlp
+      - run: python tools/find_science.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: science-candidates
+          path: build/science_candidates.json
