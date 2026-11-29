@@ -1,0 +1,14 @@
+{
+ "maths-1-8": ["Comparing numbers", "Ordering numbers", "greater than less than"],
+ "maths-1-11": ["Highest Common Factor", "HCF", "Greatest common factor"],
+ "maths-1-12": ["Lowest Common Multiple", "LCM", "Least common multiple"],
+ "maths-1-13": ["Number patterns", "Number sequence", "patterns grade 4"],
+ "science-1-3": ["lungs healthy", "smoking effects lungs", "care of the respiratory system"],
+ "science-1-6": ["healthy heart", "exercise heart"],
+ "science-1-10": ["communicable diseases", "germs spread", "spread of diseases"],
+ "science-1-11": ["water borne diseases", "clean water", "cholera diarrhoea"],
+ "science-1-12": ["food hygiene", "food spoilage", "food preservation"],
+ "english-1-1": ["introducing yourself", "oral communication", "speaking skills"],
+ "english-1-5": ["debate", "expressing opinions", "persuasive writing"],
+ "english-1-15": ["procedural writing", "giving instructions", "sequencing events"]
+}
