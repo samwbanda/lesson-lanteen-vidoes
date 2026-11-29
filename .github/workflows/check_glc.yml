@@ -1,0 +1,21 @@
+name: Check online videos
+
+# Gets the subtitles and details of every video the app links to, so they
+# can be checked for topic and level. Downloads text only, never videos.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [data/online_videos.json, tools/check_glc.py]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -U yt-dlp
+      - run: python tools/check_glc.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: video-check
+          path: build/check
