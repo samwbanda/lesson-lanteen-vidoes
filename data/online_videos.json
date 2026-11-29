@@ -1,5 +1,6 @@
 {
  "source": "Guyana Learning Channel (YouTube). Matched by title; play online only until the Ministry gives permission to download.",
+ "hideUnchecked": false,
  "lessons": {
   "maths-1-1": [
    {
@@ -164,6 +165,11 @@
     "youtubeId": "OuUENT55MtQ",
     "title": "Science - Grade 4: The Respiratory System",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "zDo-UG3i75o",
+    "title": "Why Do We Have Snot? (MIT Explains)",
+    "credit": "Video by MIT+K12 (MIT). Plays from YouTube."
    }
   ],
   "science-1-2": [
@@ -200,6 +206,11 @@
     "youtubeId": "OI8wBxvaYoY",
     "title": "Science for Life: The Circulatory System",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "tF9-jLZNM10",
+    "title": "How to Feel Your Heart Beat",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
    }
   ],
   "science-1-5": [
@@ -224,6 +235,11 @@
     "youtubeId": "qzso1veGA3Q",
     "title": "Science - Grade 5: The Human Body - The Effects of Exercise",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "tF9-jLZNM10",
+    "title": "How to Feel Your Heart Beat",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
    }
   ],
   "science-1-7": [
@@ -231,6 +247,11 @@
     "youtubeId": "ohmlocFe77s",
     "title": "NGSA Revision: Science - Food Groups",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "L9ymkJK2QCU",
+    "title": "The 5 Fabulous Food Groups",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
    }
   ],
   "science-1-8": [
@@ -238,6 +259,11 @@
     "youtubeId": "ohmlocFe77s",
     "title": "NGSA Revision: Science - Food Groups",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "z9TIlM96lT8",
+    "title": "Gotta Eat!",
+    "credit": "Video by Crash Course Kids. Plays from YouTube."
    }
   ],
   "science-1-9": [
@@ -250,6 +276,23 @@
     "youtubeId": "BEkdqn6eYWk",
     "title": "Science for Life: The Effects of a High-Fat Diet",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "L9ymkJK2QCU",
+    "title": "The 5 Fabulous Food Groups",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
+   }
+  ],
+  "science-1-10": [
+   {
+    "youtubeId": "4uzNnKm41W8",
+    "title": "Colds, the Flu, and You",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
+   },
+   {
+    "youtubeId": "zVmzQuxlfw8",
+    "title": "All About Sneezes!",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
    }
   ],
   "science-1-11": [
@@ -257,6 +300,18 @@
     "youtubeId": "LMcGSPS8AR4",
     "title": "Science - Grade 5: Water Pollution",
     "credit": "Video by the Guyana Learning Channel, Ministry of Education, Guyana. Plays from YouTube."
+   },
+   {
+    "youtubeId": "Npv47F3GK2w",
+    "title": "Keeping Our Water Clean!",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
+   }
+  ],
+  "science-1-12": [
+   {
+    "youtubeId": "XntinCBEC9U",
+    "title": "How Do Soap and Water Make Us Clean?",
+    "credit": "Video by SciShow Kids. Plays from YouTube."
    }
   ],
   "english-1-2": [
