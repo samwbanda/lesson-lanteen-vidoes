@@ -1,0 +1,16 @@
+name: Find Guyana Learning Channel videos
+
+on:
+  workflow_dispatch:
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -U yt-dlp
+      - run: python tools/find_glc.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: glc-candidates
+          path: build/glc_candidates.json

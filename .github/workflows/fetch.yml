@@ -3,7 +3,7 @@ name: Fetch videos
 on:
   push:
     branches: [main]
-    paths: [videos.json, tools/**, .github/workflows/fetch.yml]
+    paths: [videos.json, tools/fetch_khan.py, .github/workflows/fetch.yml]
   workflow_dispatch:
 
 permissions:
