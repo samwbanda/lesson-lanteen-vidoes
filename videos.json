@@ -18,6 +18,16 @@
   "maths-1-19": {"title": "Rewriting fractions as decimals", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-decimals/writing-fractions-as-decimals/v/rewriting-fractions-as-decimals-math-4th-grade-khan-academy"},
   "maths-1-20": {"title": "Comparing decimals (tenths and hundredths)", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/cc-4th-decimals/cc-4th-compare-decimals/v/comparing-decimals-with-hundredths"},
   "english-1-4": {"title": "The present tense", "url": "https://www.khanacademy.org/humanities/class-10-english-grammar/x3d67a837f6da8e6b:mijbil-the-otter/x3d67a837f6da8e6b:verb-tenses/v/present-tense-verbs-the-parts-of-speech"},
-  "english-1-8": {"title": "Introduction to nouns", "url": "https://en.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:nouns-building-knowledge-8-grammar/v/introduction-to-nouns-the-parts-of-speech-grammar-khan-academy"}
+  "english-1-8": {"title": "Introduction to nouns", "url": "https://en.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:nouns-8-grammar/x435b1de09a877dd7:nouns-building-knowledge-8-grammar/v/introduction-to-nouns-the-parts-of-speech-grammar-khan-academy"},
+  "maths-2-5": {"title": "Angles: introduction", "url": "https://www.khanacademy.org/math/geometry-home/geometry-angles/geometry-angle-intro/v/angle-basics"},
+  "maths-2-6": {"title": "Drawing acute, right and obtuse angles", "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/plane-figures/imp-angle-introduction/v/drawing-acute-right-and-obtuse-angles"},
+  "maths-2-7": {"title": "Measuring angles in degrees", "url": "https://www.khanacademy.org/math/basic-geo/basic-geo-angles/basic-geo-angle-basics/v/measuring-angles-in-degrees"},
+  "maths-2-8": {"title": "Classifying triangles", "url": "https://en.khanacademy.org/math/4th-grade-illustrative-mathematics/xa755074f458c4b7e:properties-of-two-dimensional-shapes/xa755074f458c4b7e:ways-to-look-at-triangles/v/scalene-isosceles-equilateral-acute-right-obtuse"},
+  "maths-2-9": {"title": "Intro to quadrilaterals", "url": "https://en.khanacademy.org/math/get-ready-for-4th-gradeph/x6065d50d39116f3b:geometry/x6065d50d39116f3b:plane-solid-figures/v/introduction-to-types-of-quadrilaterals"},
+  "maths-2-12": {"title": "Counting faces and edges of 3D shapes", "url": "https://www.khanacademy.org/math/mat-4-basico/x2bcd4eb04921b392:geometria/x2bcd4eb04921b392:vistas-de-figuras-en-3d/v/counting-faces-and-edges-of-3d-shapes"},
+  "english-2-5": {"title": "Meet the preposition", "url": "https://www.khanacademy.org/ela/8th-grade-reading-and-vocabulary/x435b1de09a877dd7:prepositions-and-interjections/x435b1de09a877dd7:prepositions-and-prepositional-phrases-8-grammar/v/meet-the-preposition"},
+  "english-2-8": {"title": "Simple and compound sentences", "url": "https://en.khanacademy.org/ela/7th-and-8th-grade-grammar/x9e6f4267f632f2c6:sentences-clauses-and-phrases-7/x9e6f4267f632f2c6:coordinating-conjunctions-and-compound-sentences-7/v/simple-and-compound-sentences-syntax-khan-academy"},
+  "english-2-11": {"title": "Introduction to verbs", "url": "https://www.khanacademy.org/ela/7th-and-8th-grade-grammar/x9e6f4267f632f2c6:verbs-7/x9e6f4267f632f2c6:verbs-building-knowledge-7/v/introduction-to-verbs-the-parts-of-speech-grammar"},
+  "english-2-14": {"title": "What are linking verbs?", "url": "https://en.khanacademy.org/v/linking-verbs-the-parts-of-speech-grammar"}
  }
 }
